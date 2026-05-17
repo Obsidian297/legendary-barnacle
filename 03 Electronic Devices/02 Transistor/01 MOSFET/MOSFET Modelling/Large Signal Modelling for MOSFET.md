@@ -1,0 +1,1 @@
+This is regarding DC [[Signals]]' interaction with [[MOSFET]]

@@ -1,0 +1,1 @@
+Positive sequence means that when this is fed to an [[Induction Motor]], it will rotate clockwise.

@@ -1,0 +1,4 @@
+- Plan the routing, use both front and back layers
+- Place components, and then experiment with the routing
+- Refer to datasheets for all ICs, to figure 
+- 
